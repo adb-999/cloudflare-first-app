@@ -1,0 +1,27 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  margin: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: 100px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px #0001;
+}
+
+.message {
+  background: #ecfdf5;
+  padding: 20px;
+  border-radius: 8px;
+  color: #166534;
+}
+
+.error {
+  color: red;
+}
